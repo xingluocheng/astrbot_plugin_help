@@ -1,0 +1,17 @@
+name: astrbot_plugin_help
+display_name: 大肥鱼指令总览
+short_desc: 所有指令集中到 /help，一页看完
+desc: |-
+  把本机上所有自写插件的指令收在一处，打 /help 就全看到。
+
+  以前每个插件各有一份帮助（自拍帮助、空间帮助……），翻起来烦。
+  现在只维护这一份：/help 列出全部指令和自然语言用法。
+version: 1.0.4
+author: xingluocheng
+repo: https://github.com/xingluocheng/astrbot_plugin_help
+astrbot_version: ">=4.17.0"
+support_platforms:
+  - aiocqhttp
+tags:
+  - 指令
+  - 帮助
