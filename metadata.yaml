@@ -6,8 +6,8 @@ desc: |-
 
   以前每个插件各有一份帮助（自拍帮助、空间帮助……），翻起来烦。
   现在只维护这一份：/help 列出全部指令和自然语言用法。
-version: 1.0.4
-author: xingluocheng
+version: 1.0.5
+author: 星落晨
 repo: https://github.com/xingluocheng/astrbot_plugin_help
 astrbot_version: ">=4.17.0"
 support_platforms:
