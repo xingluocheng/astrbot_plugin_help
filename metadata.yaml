@@ -6,7 +6,12 @@ desc: |-
 
   以前每个插件各有一份帮助（自拍帮助、空间帮助……），翻起来烦。
   现在只维护这一份：/help 列出全部指令和自然语言用法。
-version: 1.0.5
+  【版本历史】
+  1.0.6　关联插件提示标记改放本插件数据目录（审核修复）
+  1.0.5　插件作者署名改为「星落晨」；新增关联插件提示（只提示一次）
+  1.0.4　加插件头像 logo.png；补 README.md 和 metadata 的版本要求 / 支持平台 / 标签
+  1.0.1　首个版本：所有自写插件的指令收在一处，/help 一页看完
+version: 1.0.6
 author: 星落晨
 repo: https://github.com/xingluocheng/astrbot_plugin_help
 astrbot_version: ">=4.17.0"
