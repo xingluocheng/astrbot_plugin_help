@@ -102,6 +102,11 @@ class HelpPlugin(Star):
         self.config = config or {}
         logger.info(f"{TAG} 已加载，指令总览在 /help")
 
+    async def initialize(self):
+        from .siblings import notice_once
+
+        notice_once(self.context)
+
     @filter.command("help")
     async def cmd_help(self, event: AstrMessageEvent):
         """所有指令都在这儿。"""
